@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Design Tokens — Direção Visual "Prancha Técnica"
+   Referência: emilkowalski/skills (emil-design-eng, animate, apple-design)
+   ========================================================================== */
+
+:root {
+  /* Paleta — Papel, Tinta e Acento Pontual */
+  --bg-paper: #f3f1ec;
+  --bg-surface: #eae6de;
+  --bg-surface-hover: #e3ded4;
+  --bg-ink: #111110;
+  --bg-ink-soft: #1b1b19;
+
+  --text-primary: #111110;
+  --text-secondary: #4c4a45;
+  --text-muted: #726f68;
+  --text-on-ink: #f3f1ec;
+  --text-on-ink-muted: #a9a59c;
+
+  --accent: #ff4a1c;
+  --accent-hover: #e03c12;
+  --accent-soft: rgba(255, 74, 28, 0.1);
+
+  /* Linhas e Sombras (sombras semitransparentes > bordas pesadas) */
+  --line-hairline: rgba(17, 17, 16, 0.11);
+  --line-strong: rgba(17, 17, 16, 0.22);
+  --line-on-ink: rgba(243, 241, 236, 0.14);
+
+  --shadow-subtle: 0 1px 2px rgba(17, 17, 16, 0.05), 0 0 0 1px rgba(17, 17, 16, 0.08);
+  --shadow-card: 0 12px 32px -12px rgba(17, 17, 16, 0.14), 0 0 0 1px rgba(17, 17, 16, 0.08);
+  --shadow-float: 0 16px 40px -12px rgba(17, 17, 16, 0.22), 0 0 0 1px rgba(17, 17, 16, 0.1);
+
+  /* Tipografia */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Escala Tipográfica Fluida */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-2xl: clamp(1.75rem, 3vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 4.5vw, 3.75rem);
+  --text-hero: clamp(3.1rem, 9.2vw, 7.75rem);
+
+  /* Espaçamento e Grid */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-height: 72px;
+
+  /* Raios */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  /* Curvas de Motion (emil-design-eng) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Durações */
+  --dur-press: 160ms;
+  --dur-ui: 220ms;
+  --dur-panel: 360ms;
+  --dur-reveal: 750ms;
+
+  /* Camadas */
+  --z-grid: 0;
+  --z-base: 1;
+  --z-nav: 100;
+  --z-backdrop: 190;
+  --z-drawer: 200;
+  --z-float: 90;
+}

@@ -1,33 +1,356 @@
-/* --- NAVBAR (Barra de Navegação) --- */
+/* ==========================================================================
+   Components — Botões, Segmented Controls, Acordeões, Badges e Back-to-Top
+   ========================================================================== */
 
-/* Fixa e com a cor pedida */
-#mainNav {
-  background-color: #222; /* Cor exata que você pediu */
-  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* Sombra suave para destacar do fundo */
-  padding-top: 15px;
-  padding-bottom: 15px;
-  transition: all 0.3s;
+/* --------------------------------------------------------------------------
+   Botões (press feedback scale 0.97 em 160ms var(--ease-out))
+   -------------------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.8rem 1.35rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: transform var(--dur-press) var(--ease-out),
+              background-color 150ms ease,
+              color 150ms ease,
+              box-shadow 150ms ease;
 }
 
-/* Estilo dos Links */
-#mainNav .navbar-nav .nav-item .nav-link {
-  color: #fff;
-  font-weight: 600;
-  font-size: 0.9rem;
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn--primary {
+  background-color: var(--bg-ink);
+  color: var(--text-on-ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--primary:hover {
+    background-color: var(--accent);
+    color: var(--text-on-ink);
+  }
+}
+
+.btn--accent {
+  background-color: var(--accent);
+  color: var(--text-on-ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--accent:hover {
+    background-color: var(--accent-hover);
+  }
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--secondary:hover {
+    background-color: rgba(17, 17, 16, 0.05);
+  }
+}
+
+.btn--ghost-ink {
+  background-color: rgba(243, 241, 236, 0.08);
+  color: var(--text-on-ink);
+  box-shadow: inset 0 0 0 1px var(--line-on-ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--ghost-ink:hover {
+    background-color: rgba(243, 241, 236, 0.14);
+  }
+}
+
+.btn--sm {
+  padding: 0.55rem 1rem;
+  font-size: 0.8rem;
+}
+
+/* Botão de ícone circular */
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-subtle);
+  background-color: var(--bg-paper);
+  transition: transform var(--dur-press) var(--ease-out),
+              background-color 150ms ease,
+              color 150ms ease;
+}
+
+.icon-btn:active {
+  transform: scale(0.94);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .icon-btn:hover {
+    background-color: var(--bg-ink);
+    color: var(--text-on-ink);
+  }
+}
+
+/* Crossfade com blur(2px) para feedback de cópia (emil-design-eng) */
+.copy-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: filter 180ms ease, opacity 180ms ease;
+}
+
+.copy-label.is-swapping {
+  filter: blur(2px);
+  opacity: 0.65;
+}
+
+/* --------------------------------------------------------------------------
+   Tags / Badges
+   -------------------------------------------------------------------------- */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Segmented Control Interativo com Pílula Deslizante
+   -------------------------------------------------------------------------- */
+.segmented {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  background-color: rgba(17, 17, 16, 0.06);
+  border-radius: var(--radius-pill);
+  max-width: 100%;
+}
+
+.segmented__indicator {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  height: calc(100% - 8px);
+  background-color: var(--bg-ink);
+  border-radius: var(--radius-pill);
+  pointer-events: none;
+  z-index: 0;
+  transform: translate3d(0, 0, 0);
+  transition: transform 260ms var(--ease-out), width 260ms var(--ease-out);
+  will-change: transform, width;
+}
+
+.segmented__btn {
+  position: relative;
+  z-index: 1;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  padding-left: 15px;
-  padding-right: 15px;
+  color: var(--text-secondary);
+  transition: color 180ms ease, transform var(--dur-press) var(--ease-out);
 }
 
-/* Efeito ao passar o mouse (Hover) e link ativo */
-#mainNav .navbar-nav .nav-item .nav-link:hover,
-#mainNav .navbar-nav .nav-item .nav-link.active {
-  color: #ff4500; /* Usei o mesmo laranja do seu Hero para combinar */
+.segmented__btn:active {
+  transform: scale(0.97);
 }
 
-/* Ajuste para o nome/logo */
-#mainNav .navbar-brand {
-  font-size: 1.4rem;
-  letter-spacing: 1px;
+.segmented__btn[aria-selected="true"],
+.segmented__btn.is-active {
+  color: var(--text-on-ink);
+}
+
+/* Fallback limpo quando quebra em 2 linhas em telas muito estreitas */
+.segmented.is-wrapped .segmented__indicator {
+  opacity: 0;
+}
+
+.segmented.is-wrapped .segmented__btn[aria-selected="true"],
+.segmented.is-wrapped .segmented__btn.is-active {
+  background-color: var(--bg-ink);
+  color: var(--text-on-ink);
+}
+
+/* --------------------------------------------------------------------------
+   Acordeão Editorial (Cursos e Serviços)
+   -------------------------------------------------------------------------- */
+.accordion-item {
+  border-bottom: 1px solid var(--line-hairline);
+}
+
+.accordion-trigger {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  gap: 1rem 1.5rem;
+  align-items: center;
+  text-align: left;
+  padding: 1.25rem 0.5rem;
+  border-radius: var(--radius-xs);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .accordion-trigger:hover {
+    background-color: rgba(17, 17, 16, 0.035);
+  }
+}
+
+.accordion-trigger__index {
+  color: var(--text-muted);
+}
+
+.accordion-trigger__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.accordion-trigger__sub {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.accordion-trigger__icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+  color: var(--text-primary);
+  transition: transform 240ms var(--ease-out), background-color 160ms ease, color 160ms ease;
+}
+
+.accordion-item.is-open .accordion-trigger__icon {
+  transform: rotate(45deg);
+  background-color: var(--accent);
+  color: var(--text-on-ink);
+  box-shadow: none;
+}
+
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 280ms var(--ease-out), opacity 220ms var(--ease-out);
+}
+
+.accordion-item.is-open .accordion-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-panel__inner {
+  overflow: hidden;
+}
+
+.accordion-panel__content {
+  padding: 0 0.5rem 1.5rem calc(76px + 1.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.accordion-panel__text {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  max-width: 62ch;
+  line-height: 1.6;
+}
+
+.service-deliverables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  .accordion-trigger {
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    gap: 0.75rem;
+    padding-inline: 0.25rem;
+  }
+
+  .accordion-panel__content {
+    padding: 0 0.25rem 1.25rem 0.25rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Botão Voltar ao Topo
+   -------------------------------------------------------------------------- */
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--bg-ink);
+  color: var(--text-on-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-float);
+  z-index: var(--z-float);
+  opacity: 0;
+  transform: translateY(10px) scale(0.95);
+  pointer-events: none;
+  transition: opacity 200ms var(--ease-out),
+              transform 200ms var(--ease-out),
+              background-color 150ms ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.back-to-top:active {
+  transform: scale(0.94);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .back-to-top:hover {
+    background-color: var(--accent);
+  }
 }

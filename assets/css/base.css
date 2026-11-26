@@ -1,0 +1,193 @@
+/* ==========================================================================
+   Base — Reset, Tipografia, Acessibilidade e Textura de Prancha
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 24px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-paper);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  position: relative;
+}
+
+body.drawer-open {
+  overflow: hidden;
+}
+
+/* Seleção de texto com acento */
+::selection {
+  background-color: var(--accent);
+  color: var(--bg-paper);
+}
+
+/* Foco visível acessível */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 300;
+  background: var(--bg-ink);
+  color: var(--text-on-ink);
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-decoration: none;
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+p, figure, blockquote, dl {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Utilitários tipográficos */
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.prose {
+  max-width: 65ch;
+  color: var(--text-secondary);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Linhas guias sutis de prancha técnica (fundo fixo discreto) */
+.blueprint-guides {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-grid);
+  display: flex;
+  justify-content: center;
+  padding-inline: var(--gutter);
+}
+
+.blueprint-guides__inner {
+  width: 100%;
+  max-width: var(--container-max);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-inline: 1px solid rgba(17, 17, 16, 0.045);
+}
+
+.blueprint-guides__inner span {
+  border-right: 1px solid rgba(17, 17, 16, 0.045);
+}
+
+.blueprint-guides__inner span:last-child {
+  border-right: 0;
+}
+
+@media (max-width: 768px) {
+  .blueprint-guides__inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .blueprint-guides__inner span:nth-child(n+3) {
+    display: none;
+  }
+}
+
+/* Reduced Motion — mais suave, não abrupto */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 120ms !important;
+  }
+
+  .hero-reveal-line > span,
+  .hero-fade,
+  .reveal-media {
+    transform: none !important;
+    clip-path: none !important;
+    opacity: 1 !important;
+  }
+}

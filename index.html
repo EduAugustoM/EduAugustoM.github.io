@@ -1,1012 +1,1187 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Eduardo Augusto | Portfólio</title>
-  
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  
-  <link href="assets/css/main.css" rel="stylesheet">
-  <link href="assets/css/hero.css" rel="stylesheet">
-  <link href="assets/css/sections.css" rel="stylesheet">
-  <link href="assets/css/components.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eduardo Augusto — Engenharia, Dados &amp; Design</title>
+  <meta name="description"
+    content="Portfólio de Eduardo Augusto de Oliveira Mendes: Engenheiro Civil, Desenvolvedor, Designer e Cientista de Dados em Santa Helena de Goiás.">
+  <meta name="theme-color" content="#f3f1ec">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eduardo Augusto — Engenharia, Dados &amp; Design">
+  <meta property="og:description"
+    content="Projetos em análise de dados, visualização arquitetônica, desenvolvimento web e identidade visual.">
+  <meta property="og:image" content="assets/images/opt/rosto-900.webp">
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111110'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff4a1c'/%3E%3C/svg%3E">
+
+  <!-- Fontes: Space Grotesk (Display), Inter (Texto), JetBrains Mono (Cotas/Metadados) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Arquitetura CSS -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg fixed-top navbar-dark" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#hero">Eduardo Augusto</a>
-      
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo principal</a>
 
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#hero">Início</a></li>
-          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" href="#resumo">Resumo</a></li>
-          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfólio</a></li>
-          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  <div id="hero" class="hero d-flex align-items-center justify-content-center text-center">
-    <div class="container">
-      
-      <img src="assets/images/rosto.jpg" alt="Foto de Eduardo Augusto" class="hero-profile-img mb-4">
-      
-      <p class="hero-greeting mb-2">Olá, seja bem vindo!</p>
-      <p class="hero-subtitle mb-2">Eu sou</p>
-      <h1 class="hero-title mb-3">Eduardo Augusto</h1>
-      <p class="hero-subtitle mb-5">
-        Engenheiro Civil | Designer | Desenvolvedor | Cientista de Dados
-      </p>
-      
-      <a href="#sobre" class="btn btn-hero mb-5">SOBRE MIM <i class="bi bi-chevron-down ms-2"></i></a>
-      
-      <div class="social-links">
-        <a href="https://wa.me/5564992008086" target="_blank" rel="noopener noreferrer" aria-label="WhatsaApp" class="whatsapp"><i class="bi bi-whatsapp"></i></a>
-        <a href="https://github.com/EduAugustoM" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="github"><i class="bi bi-github"></i></a>
-        <a href="https://linkedin.com/in/eduardo-augusto-mendes" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      </div>
-
+  <!-- Linhas guias sutis de prancha técnica -->
+  <div class="blueprint-guides" aria-hidden="true">
+    <div class="blueprint-guides__inner">
+      <span></span><span></span><span></span><span></span>
     </div>
   </div>
 
-  <section id="sobre" class="section-sobre py-5" style="max-width: 1000px; margin: 0 auto;">
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-          <h4 class="section-title-upper">SOBRE</h4>
-          <h2 class="section-title-main">Quem sou</h2>
-          <div class="line-separator"></div>
-        </div>
-      </div>
-
-      <div class="row text-center mb-5">
-        <div class="col-lg-12 mx-auto">
-          <p class="text-muted">
-            Engenheiro Civil com sólida experiência em detalhamento de projetos e orçamentos,
-            atualmente em transição estratégica para as áreas de Tecnologia da Informação e Ciência de Dados.
-            Residente em Santa Helena de Goiás, trago a disciplina analítica e a precisão técnica da engenharia para o universo digital,
-            combinando visão estrutural com inovação para resolver problemas.
-          </p>
-          <p class="text-muted">
-            Desde 2023, dedico-me a uma dupla formação acadêmica, cursando o 6º período de 
-            Sistemas de Informação na Universidade Estadual de Goiás e Ciência de Dados na XP Educação.
-            Possuo um stack técnico versátil que abrange linguagens de programação (Python, Java, C, R, JavaScript/NodeJS),
-            desenvolvimento web e manipulação de bancos de dados (MySQL, MongoDB),
-            além de ferramentas de Business Intelligence como Power BI e Excel.
-            Complemento meu perfil técnico com habilidades em design visual e prototipagem (Figma, Adobe Suite),
-            permitindo uma visão holística entre back-end, dados e front-end.
-          </p>
-          <p class="text-muted">
-            Minha atuação é orientada por metodologias ágeis, como Scrum e Kanban, com foco em eficiência e entregas de valor.
-            Alia-se a isso um perfil investigativo, detalhista e colaborativo,
-            com facilidade para integrar equipes multidisciplinares e rápida assimilação de novas tecnologias.
-          </p>
-        </div>
-      </div>
-
-      <div class="row">
-        
-        <div class="col-lg-6 mb-5 profile-column">
-          <h3 class="column-title">PERFIL</h3>
-          <p class="text-muted mb-4">
-            Profissional híbrido que combina lógica de dados e visão estética para transformar problemas em soluções funcionais e intuitivas.
-          </p>
-          <ul class="list-unstyled profile-list">
-            <li class="mb-3"><strong>NOME:</strong> Eduardo Augusto</li>
-            <li class="mb-3"><strong>DATA DE NASCIMENTO:</strong> 04/09/1995</li>
-            <li class="mb-3"><strong>FORMAÇÃO:</strong> Engenharia Civil, Sistemas de Informação e Ciência de dados</li>
-          </ul>
-
-          <div class="slider-min-height">
-            
-            <div class="profile-slide active" data-profile-slide="1">
-
-              
-              <div class="skill-item mt-4">
-                <p class="skill-info mb-1"><strong>PORTUGUÊS</strong> <span class="bullet">•</span> nativo</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 100%"><span class="skill-tooltip">100%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="profile-slide" data-profile-slide="2">
-               <div class="skill-item mt-4">
-                <p class="skill-info mb-1"><strong>INGLÊS</strong> <span class="bullet">•</span> avançado</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 80%"><span class="skill-tooltip">80%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="profile-slide" data-profile-slide="3">
-               <div class="skill-item mt-4">
-                <p class="skill-info mb-1"><strong>ESPANHOL</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 40%"><span class="skill-tooltip">40%</span></div>
-                </div>
-              </div>
-            </div>
-
-          </div> <div class="pagination-container">
-            <span class="dot profile-dot active" onclick="changeProfileSlide(1)"></span>
-            <span class="dot profile-dot" onclick="changeProfileSlide(2)"></span>
-            <span class="dot profile-dot" onclick="changeProfileSlide(3)"></span>
-          </div>
-        </div>
-
-
-        <div class="col-lg-6">
-          <h3 class="column-title">SKILLS</h3>
-          <p class="text-muted mb-4">
-            Segue uma visão geral dos meus níveis de domínio em tecnologias relevantes no mercado, acompanhada de uma porcentagem de autoavaliação:
-          </p>
-
-          <div class="slider-min-height">
-            
-            <div class="skill-slide active" data-skill-slide="1">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>EXCEL</strong> <span class="bullet">•</span> avançado</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 85%"><span class="skill-tooltip">85%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>PYTHON</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>POWER BI</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 60%"><span class="skill-tooltip">60%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-slide" data-skill-slide="2">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>MYSQL</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>MONGODB</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 60%"><span class="skill-tooltip">60%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>JAVASCRIPT</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-slide" data-skill-slide="3">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>JAVA</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 30%"><span class="skill-tooltip">30%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>HTML</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>CSS</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-            </div>
-            
-            <div class="skill-slide" data-skill-slide="4">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>LINGUAGEM C</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 35%"><span class="skill-tooltip">35%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>LINGUAGEM R</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 30%"><span class="skill-tooltip">30%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>AWS</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 35%"><span class="skill-tooltip">35%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-slide" data-skill-slide="5">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>SCIKIT-LEARN</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 30%"><span class="skill-tooltip">30%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>ETL</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>LINUX</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 60%"><span class="skill-tooltip">60%</span></div>
-                </div>
-              </div>
-            </div>
-            
-            <div class="skill-slide" data-skill-slide="6">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>GOOGLE ANALYTICS</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 30%"><span class="skill-tooltip">30%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>DOCKER</strong> <span class="bullet">•</span> básico</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 30%"><span class="skill-tooltip">30%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>FIGMA</strong> <span class="bullet">•</span> avançado</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 75%"><span class="skill-tooltip">75%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-slide" data-skill-slide="7">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>PHOTOSHOP</strong> <span class="bullet">•</span> avançado</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 90%"><span class="skill-tooltip">90%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>ILLUSTRATOR</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 70%"><span class="skill-tooltip">70%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>CANVA</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-slide" data-skill-slide="8">
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>REVIT</strong> <span class="bullet">•</span> avançado</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 80%"><span class="skill-tooltip">80%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>AUTOCAD</strong> <span class="bullet">•</span> avançado</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 85%"><span class="skill-tooltip">85%</span></div>
-                </div>
-              </div>
-              <div class="skill-item mb-4">
-                <p class="skill-info mb-1"><strong>SKETCHUP</strong> <span class="bullet">•</span> intermediário</p>
-                <div class="progress custom-progress">
-                  <div class="progress-bar" style="width: 65%"><span class="skill-tooltip">65%</span></div>
-                </div>
-              </div>
-            </div>
-
-          </div> <div class="pagination-container">
-            <span class="dot skill-dot active" onclick="changeSkillSlide(1)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(2)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(3)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(4)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(5)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(6)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(7)"></span>
-            <span class="dot skill-dot" onclick="changeSkillSlide(8)"></span>
-          </div>
-
-        </div>
-      </div>
-      
-      <div class="row mt-4">
-        <div class="col-12 text-center">
-          <a href="assets/pdf/Curriculo-Eduardo.pdf" target="_blank" class="btn btn-dark-custom">BAIXE MEU CV</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-  <section id="resumo" class="py-5">
-    <div class="container">
-      
-      <div class="row mb-5">
-        <div class="col-12 text-center">
-          <h4 class="section-title-upper">RESUMO</h4>
-          <h2 class="section-title-main">Minhas credenciais</h2>
-          <div class="line-separator"></div>
-          <p class="text-muted">Estes são os pontos que marcaram minha evolução profissional e os títulos que conquistei até aqui.</p>
-        </div>
-      </div>
-
-      <div id="xp-group" style="max-width: 850px; margin: 0 auto;"> 
-        <h3 class="text-highlight">Experiências</h3>
-        
-        <div class="resume-wrapper">
-          
-          <div class="resume-slide active" data-slide="1">
-            <div class="resume-item">
-              <div class="resume-left">
-                <span class="resume-company">Freelancer</span>
-                <span class="resume-date">Junho, 2021 - Atual</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-eye"></i></div>
-              <div class="resume-right">
-                <h4 class="resume-title">Profissional Autônomo</h4>
-                <p class="resume-desc" >
-                  Trabalho de forma independente em projetos bem diversos, que vão da engenharia à informática,
-                  sempre focando no que os clientes precisam. Nesse tempo, já criei projetos arquitetônicos,
-                  desenvolvi landing pages, escrevi artigos científicos e também dei monitoria acadêmica.
-                  Além disso, produzi materiais visuais como logotipos, posts para redes sociais e infográficos para campanhas de marketing digital.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="2">
-            <div class="resume-item">
-              <div class="resume-left">
-                <span class="resume-company">Transcargas</span>
-                <span class="resume-date">Agosto, 2013 - Junho, 2015</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-briefcase"></i></div>
-              <div class="resume-right">
-                <h4 class="resume-title">Auxiliar Administrativo</h4>
-                <p class="resume-desc">
-                    Atuei em funções de suporte administrativo e operacional, cuidando de tarefas como 
-                     organização de arquivos, recepção e envio de documentos, criação e gestão de planilhas,
-                      cadastro de motoristas e lançamento de notas fiscais. Também tenho experiência com montagem e manutenção de computadores,
-                       o que me levou a gerenciar equipamentos além de realizar serviços técnicos como instalação de softwares, formatação e outras demandas ligadas à área de TI.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="3">
-            <div class="resume-item">
-              <div class="resume-left">
-                <span class="resume-company">Prefeitura Municipal</span>
-                <span class="resume-date">Dezembro, 2020 - Fevereiro, 2021</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-person-workspace"></i></div>
-              <div class="resume-right">
-                <h4 class="resume-title">Estágio em Engenharia Civil</h4>
-                <p class="resume-desc">
-                  Atuei no serviço de atendimento ao púbico, análise prévia de documentação de pedidos ao setor de engenharia,
-                  elaboração de alvará de construção, termo de habite-se, termo de numeração predial,
-                  documentos de desmembramento e remembramento de lotes para futura aprovação,
-                  além da análise prévia e controle de documentos recebidos e ebviados pelo setor de obras através do sistema PRODATA.</p>
-              </div>
-            </div>
-          </div>
-
-        </div> <div class="resume-pagination">
-          <span class="dot active" onclick="changeResumeSlide('xp-group', 1)"></span>
-          <span class="dot" onclick="changeResumeSlide('xp-group', 2)"></span>
-          <span class="dot" onclick="changeResumeSlide('xp-group', 3)"></span>
-        </div>
-      </div>
-
-
-<div id="cursos-group" style="max-width: 850px; margin: 0 auto;">
-        <h3 class="text-highlight">Cursos</h3>
-
-        <div class="resume-wrapper">
-          <div class="resume-slide active" data-slide="1">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="https://ada.tech/certificado?code=3f0a5269-58c4-4ef3-8c6f-7b19b85438f2" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Março, 2024</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-database-fill"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Vem Ser Tech - Dados</h4>
-                <p class="resume-desc">Concluí uma formação na área de dados com carga horária total de 324 horas, incluindo lógica, banco de dados e Power BI.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="2">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="https://www.coursera.org/account/accomplishments/professional-cert/GDSCFNSRTV6X" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Junho, 2023</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-google"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Google Data Analytics (PT)</h4>
-                <p class="resume-desc">Curso completo abordando desde a formulação de perguntas até a visualização de dados e programação em R.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="3">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="https://ada.tech/certificado?code=eee8d24f-d687-a2f9-cff4-6b265e1fb106" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Junho, 2024</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-laptop"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Trilha Coders</h4>
-                <p class="resume-desc">Trilha de 16 horas em Engenharia de Dados, focada em integração e processamento de dados.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="4">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="assets/pdf/certificado_ifoodDio.pdf" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Setembro, 2023</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-terminal-fill"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Potência Tech | Ciência de Dados</h4>
-                <p class="resume-desc">Aprofundamento em metodologias para estruturar informações de forma eficiente e fluxos de dados.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="5">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="assets/pdf/Certificado - Iniciação Científica - Eduardo Augusto de Oliveira Mendes pdf-D4Sign.pdf" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Novembro, 2025</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-file-earmark-bar-graph"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Iniciação Científica</h4>
-                <p class="resume-desc">Projeto sobre consistência e variação nas respostas de IAs, envolvendo coleta e análise crítica de dados.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="6">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="assets/pdf/Certificado - Iniciação Científica - Eduardo Augusto de Oliveira Mendes pdf-D4Sign.pdf" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Janeiro, 2025</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-person-video3"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Monitor Bolsista</h4>
-                <p class="resume-desc">Monitoria na disciplina de Algoritmos e Programação, auxiliando estudantes no desenvolvimento de lógica.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="7">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="assets/pdf/Eduardo Augusto de Oliveira Mendes - Monitoria.pdf" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Julho, 2023</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-git"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Versionamento com Git</h4>
-                <p class="resume-desc">Curso sobre controle de versão, repositórios, commits, branches e colaboração em projetos de software.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="8">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="https://cursos.alura.com.br/user/eeduardoaugusto/immersion/certificate/93109" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Outubro, 2025</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-robot"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Imersão IA</h4>
-                <p class="resume-desc">Imersão focada em Inteligência Artificial, abordando conceitos fundamentais e aplicações práticas.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="9">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="https://app.voxy.com/certificates/proficiency-test/693b391c4c69ed6da29e5065" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Dezembro, 2025</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-translate"></i></div> <div class="resume-right">
-                <h4 class="resume-title">Proficiência em Inglês</h4>
-                <p class="resume-desc">Proficiência intermediária certificada pelo Voxy, com foco em leitura, escrita e conversação.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="10">
-            <div class="resume-item">
-              <div class="resume-left">
-                <a href="assets/pdf/Certificado de Kria.pdf" target="_blank" class="resume-company">
-                  Certificado <i class="bi bi-link-45deg"></i>
-                </a>
-                <span class="resume-date">Janeiro, 2026</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-translate"></i></div> <div class="resume-right">
-                <h4 class="resume-title">KRIA</h4>
-                <p class="resume-desc">Curso de criatividade KRIA da Perestroika, com foco em estimular ideias inovadoras e pensamento criativo.</p>
-              </div>
-            </div>
-          </div>
-
-        </div> 
-        <div class="resume-pagination">
-          <span class="dot active" onclick="changeResumeSlide('cursos-group', 1)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 2)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 3)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 4)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 5)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 6)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 7)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 8)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 9)"></span>
-          <span class="dot" onclick="changeResumeSlide('cursos-group', 10)"></span>
-        </div>
-      </div>
-
-      <div id="acad-group" style="max-width: 850px; margin: 0 auto;"> 
-        <h3 class="text-highlight">Formações Acadêmicas</h3>
-        
-        <div class="resume-wrapper">
-          
-          <div class="resume-slide active" data-slide="1">
-            <div class="resume-item">
-              <div class="resume-left">
-                <span class="resume-company">Instituto Federal Goiano</span>
-                <span class="resume-date">Fevereiro, 2016 - Julho, 2021</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-gear"></i></div>
-              <div class="resume-right">
-                <h4 class="resume-title">Engenharia Civil</h4>
-                <p class="resume-desc" >
-                  Tenho verdadeira paixão pela Engenharia Civil, pois sempre me encantei com projetos e obras, 
-                  desde a construção de casas até grandes empreendimentos. O processo de transformar ideias em estruturas concretas me fascina, 
-                  e cada detalhe de planejamento e execução despertou meu interesse. Além disso, gosto muito de trabalhar com números, 
-                  cálculos e análises, que são parte essencial dessa área e tornam cada desafio ainda mais estimulante.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="2">
-            <div class="resume-item">
-              <div class="resume-left">
-                <span class="resume-company">UEG</span>
-                <span class="resume-date">Fevereiro, 2023 - Dezembro, 2026</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-pc-display"></i></div>
-              <div class="resume-right">
-                <h4 class="resume-title">Sistemas de Informação</h4>
-                <p class="resume-desc">
-                    Decidi cursar Sistemas de Informação porque sempre tive interesse por tecnologia e tudo que envolve a área da computação, 
-                    mesmo sem ter tido antes a oportunidade de me aprofundar. Quando surgiu uma vaga presencial que despertou meu interesse, 
-                    percebi que era o momento certo de seguir esse caminho. Desde então, tenho me encantado com cada processo ligado à tecnologia 
-                    e descoberto ainda mais prazer em aprender e atuar nesse universo.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="resume-slide" data-slide="3">
-            <div class="resume-item">
-              <div class="resume-left">
-                <span class="resume-company">XP Educação</span>
-                <span class="resume-date">Fevereiro, 2023 - Dezembro, 2026</span>
-              </div>
-              <div class="resume-icon-box"><i class="bi bi-bar-chart"></i></div>
-              <div class="resume-right">
-                <h4 class="resume-title">Ciência de Dados</h4>
-                <p class="resume-desc">
-                    Ingressei no curso de Ciência de Dados porque sempre fui apaixonado por números e pela lógica dos cálculos. 
-                    Quando surgiu a oportunidade de ingressar em uma graduação online de referência, 
-                    aproveitei para finalmente me aprofundar na área. Desde então, tenho buscado compreender 
-                    melhor estatística, análise de dados e tudo que envolve esse universo, unindo meu interesse por 
-                    tecnologia ao prazer de transformar informações em conhecimento.
-                </p>
-              </div>
-            </div>
-          </div>
-
-        </div> 
-        
-        <div class="resume-pagination">
-          <span class="dot active" onclick="changeResumeSlide('acad-group', 1)"></span>
-          <span class="dot" onclick="changeResumeSlide('acad-group', 2)"></span>
-          <span class="dot" onclick="changeResumeSlide('acad-group', 3)"></span>
-        </div>
-      </div>
-  </section>
-
-  <section id="portfolio" class="py-5">
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-          <h4 class="section-title-upper">PORTFÓLIO</h4> 
-          <h2 class="section-title-main">Meus Projetos</h2>
-          <div class="line-separator"></div>
-        </div>
-      </div>
-
-      <div class="row text-center">
-        <div class="col-12">
-          <p class="portfolio-desc">
-            Agora que já sabe um pouco sobre mim, gostaria de apresentar alguns dos projetos nos quais trabalhei. 
-            Sinta-se livre para analisá-los e entrar em contato caso tenha dúvidas.
-          </p>
-        </div>
-      </div>
-
-      <div id="portfolio-slider-container">
-        
-        <div class="portfolio-slide active" data-slide="1">
-          <div class="row">
-            
-            <div class="col-md-4">
-              <div class="project-box">
-                <h5 class="project-category">PROJETO DE ANÁLISE DE DADOS</h5>
-                <a href="https://github.com/EduAugustoM/deploy-ranqueamento-acoes" target="_blank">
-                  <div class="project-image-container">
-                    <img src="assets/images/graficos-cotacoes.png" alt="Projeto 1">
-                    <div class="project-overlay">
-                      <h3 class="project-title">Ranqueamento de Ações</h3>
-                      <p class="project-text">Sistema de ranking que fornece uma visão clara sobre as melhores opções de investimento 
-                        com base em indicadores fundamentais, facilitando a tomada de decisão na escolha das ações mais promissoras.</p>
-                    </div>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="project-box">
-                <h5 class="project-category">DESIGN SOCIAL MEDIA</h5>
-                <a href="https://www.instagram.com/sensyris" target="_blank">
-                  <div class="project-image-container">
-                    <img src="assets/images/Feed.png" alt="Projeto 2">
-                    <div class="project-overlay">
-                      <h3 class="project-title">Artes para Mídias Sociais</h3>
-                      <p class="project-text">Criação de artes e conteúdos visuais para mídias digitais, 
-                        voltados à divulgação e promoção de produtos, serviços e empresas, com foco em design para redes sociais.</p>
-                    </div>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="project-box">
-                <h5 class="project-category">PROJETOS ARQUITETÔNICOS</h5>
-                <a href="https://www.behance.net/gallery/241617587/Casa-Unus-Visualizacao-Arquitetonica" target="_blank">
-                  <div class="project-image-container">
-                    <img src="assets/images/primeiro-post-dudarender_05.png" alt="Projeto 3">
-                    <div class="project-overlay">
-                      <h3 class="project-title">Casa Unus</h3>
-                      <p class="project-text">Projeto arquitetônico desenvolvido no Revit, contemplando todas as representações essenciais, 
-                        como plantas, cortes, fachadas e renders. O trabalho reuniu desde a modelagem até a apresentação visual completa, 
-                        garantindo uma visão detalhada e profissional da proposta.</p>
-                    </div>
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-slide" data-slide="2">
-          <div class="row">
-            
-            <div class="col-md-4">
-              <div class="project-box">
-                <h5 class="project-category">DESIGN DE MARCAS</h5>
-                <a href="https://www.behance.net/gallery/237733473/Nuvina-Clinica-Pediatrica-Identidade-Visual" target="_blank">
-                  <div class="project-image-container">
-                    <img src="assets/images/feed 1.png" alt="Projeto 4">
-                    <div class="project-overlay">
-                      <h3 class="project-title">Identidade Visual</h3>
-                      <p class="project-text">Desenvolvi a identidade visual de uma clínica pediátrica, criando um logotipo, 
-                        definindo tipografia e paleta de cores, sempre com foco na harmonia estética e na fidelidade às necessidades e valores do cliente.</p>
-                    </div>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="project-box">
-                <h5 class="project-category">CARROSSÉIS</h5>
-                <a href="https://www.behance.net/gallery/235881329/Carrossis-Social-Media-Diversos" target="_blank">
-                  <div class="project-image-container">
-                    <img src="assets/images/copianao_01.png" alt="Projeto 5">
-                    <div class="project-overlay">
-                      <h3 class="project-title">Carrosséis Social Media</h3>
-                      <p class="project-text">Desenvolvimento de Carrosséis para mídias digitais em que transmitem visibilidade
-                        e engajamento, utilizando design atrativo e conteúdo relevante para o público-alvo.</p>
-                    </div>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="project-box">
-                <h5 class="project-category">MENU PERSONALIZADO</h5>
-                <a href="https://www.behance.net/gallery/235924305/Cardapio-de-Natal-2024-Bendito-o-Doce" target="_blank">
-                  <div class="project-image-container">
-                    <img src="assets/images/capa editada.png" alt="Projeto 5">
-                    <div class="project-overlay">
-                      <h3 class="project-title">Menu de Natal</h3>
-                      <p class="project-text">Desenvolvimento de menu para divulgação de produtos 
-                        natalinos de uma confeitaria local, com design atrativo e alinhado à identidade visual da marca.
-                      </p>
-                    </div>
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      <div class="portfolio-pagination text-center mt-4">
-        <span class="dot portfolio-dot active" onclick="changePortfolioSlide(1)"></span>
-        <span class="dot portfolio-dot" onclick="changePortfolioSlide(2)"></span>
-      </div>
-    </div>
-  </section>
-
-  <section id="servicos" class="py-5 section-dark">
-    <div class="container">
-      <div class="row mb-5">
-        <div class="col-12 text-center">
-          <h4 class="section-title-upper">SERVIÇOS</h4>
-          <h2 class="section-title-main">O que posso fazer por você?</h2>
-          <div class="line-separator mb-4"></div>
-          <p class="text-muted text-center mx-auto" style="max-width: 700px;">
-            Combinando conhecimentos de engenharia, design e tecnologia, ofereço soluções criativas e analíticas para tirar seus projetos do papel.
-          </p>
-        </div>
-      </div>
-
-      <div id="services-slider-container">
-
-        <div class="service-slide active" data-slide="1">
-          <div class="row">
-            
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-icon">
-                  <i class="bi bi-building"></i>
-                </div>
-                <h3 class="service-title">Projetos Arquitetônicos</h3>
-                <p class="service-desc">
-                  Elaboração de projetos residenciais e comerciais, focando em funcionalidade, estética e detalhamento técnico para execução.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-icon">
-                  <i class="bi bi-images"></i>
-                </div>
-                <h3 class="service-title">Renderizações Diversas</h3>
-                <p class="service-desc">
-                  Criação de imagens 3D fotorrealistas para visualização de arquitetura, interiores e produtos, valorizando a apresentação final.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-icon">
-                  <i class="bi bi-phone"></i>
-                </div>
-                <h3 class="service-title">Design Social Media</h3>
-                <p class="service-desc">
-                  Desenvolvimento de artes criativas e estratégicas para redes sociais, fortalecendo a presença digital da sua marca.
-                </p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="service-slide" data-slide="2">
-          <div class="row">
-            
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-icon">
-                  <i class="bi bi-graph-up-arrow"></i>
-                </div>
-                <h3 class="service-title">Análise de Dados</h3>
-                <p class="service-desc">
-                  Coleta, processamento e análise exploratória de dados para gerar insights valiosos e apoiar a tomada de decisões.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-icon">
-                  <i class="bi bi-code-slash"></i>
-                </div>
-                <h3 class="service-title">Desenvolvimento Web</h3>
-                <p class="service-desc">
-                  Criação de sites responsivos, landing pages e portfólios modernos utilizando HTML, CSS e JavaScript.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-4">
-              <div class="service-box">
-                <div class="service-icon">
-                  <i class="bi bi-vector-pen"></i>
-                </div>
-                <h3 class="service-title">Design de Marcas</h3>
-                <p class="service-desc">
-                  Desenvolvimento de identidades visuais, logotipos e branding completo para destacar seu negócio no mercado.
-                </p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div> 
-      
-      <div class="service-pagination">
-        <span class="service-dot active" onclick="changeServiceSlide(1)"></span>
-        <span class="service-dot" onclick="changeServiceSlide(2)"></span>
-      </div>
-
-    </div>
-  </section>
-
-  <div id="counters" class="section-counters text-white">
-    <div class="container">
-      <div class="row">
-        
-        <div class="col-sm-6 col-md-2 text-center mb-4 mb-md-0">
-          <div class="counter-icon"><i class="bi bi-check-lg"></i></div>
-          <span class="counter-num" data-target="26">0</span>
-          <p class="counter-text">PROJETOS COMPLETOS</p>
-        </div>
-
-        <div class="col-sm-6 col-md-2 text-center mb-4 mb-md-0">
-          <div class="counter-icon"><i class="bi bi-journal-text"></i></div>
-          <span class="counter-num" data-target="8">0</span>
-          <p class="counter-text">EM ANDAMENTO</p>
-        </div>
-
-        <div class="col-sm-6 col-md-2 text-center mb-4 mb-md-0">
-          <div class="counter-icon"><i class="bi bi-award"></i></div>
-          <span class="counter-num" data-target="45">0</span>
-          <p class="counter-text">CERTIFICAÇÕES</p>
-        </div>
-
-        <div class="col-sm-6 col-md-2 text-center mb-4 mb-md-0">
-          <div class="counter-icon"><i class="bi bi-lightbulb"></i></div>
-          <span class="counter-num" data-target="354">0</span>
-          <p class="counter-text">IDEIAS INCRÍVEIS</p>
-        </div>
-
-        <div class="col-sm-6 col-md-2 text-center mb-4 mb-md-0">
-          <div class="counter-icon"><i class="bi bi-cup-hot"></i></div>
-          <span class="counter-num" data-target="567">0</span>
-          <p class="counter-text">NOITES SEM DORMIR</p>
-        </div>
-
-        <div class="col-sm-6 col-md-2 text-center mb-4 mb-md-0">
-          <div class="counter-icon"><i class="bi bi-clock-history"></i></div>
-          <span class="counter-num" data-target="6048">0</span>
-          <p class="counter-text">HORAS ONLINE</p>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <div id="quote-area" class="section-quote py-5">
-    <div class="container text-center">
-      
-      <h3 class="quote-author">Leonardo da Vinci</h3>
-      <div class="line-separator mx-auto mb-4"></div>
-      
-      <div class="quote-text-box mx-auto" style="max-width: 800px;">
-        <i class="bi bi-quote quote-icon-left"></i>
-        <p class="quote-text">
-          Estude a ciência da arte. Estude a arte da ciência. Desenvolva seus sentidos — especialmente aprenda como ver. Perceba que tudo se conecta a todo o resto.
-        </p>
-        <i class="bi bi-quote quote-icon-right"></i>
-      </div>
-
-    </div>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/main.js"></script>
-  
-  <section id="contato" class="section-footer section-dark">
-      <div class="container text-center">
-        
-        <h4 class="section-title-upper">CONTATO</h4>
-        <h2 class="section-title-main">FALE COMIGO!</h2>
-        <div class="line-separator mx-auto mb-4"></div>
-        
-        <p class="text-muted mb-5">Será uma honra poder te ajudar!</p>
-
-      <div class="mt-5 mb-5">
-        <a href="https://wa.me/5564992008086" target="_blank" rel="noopener noreferrer" aria-label="WhatsaApp" class="btn btn-whatsapp-footer">
-          <i class="bi bi-whatsapp me-2"></i> ENVIAR MENSAGEM
+  <!-- Header fixo translúcido -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Eduardo Augusto — Voltar ao início">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span>Eduardo Augusto</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a class="nav-link" href="#sobre">01 Sobre</a>
+        <a class="nav-link" href="#portfolio">02 Portfólio</a>
+        <a class="nav-link" href="#resumo">03 Trajetória</a>
+        <a class="nav-link" href="#servicos">04 Serviços</a>
+        <a class="nav-link" href="#contato">05 Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="assets/pdf/Curriculo-Eduardo.pdf" target="_blank" rel="noopener noreferrer"
+          class="btn btn--secondary btn--sm header-cta">
+          Currículo PDF
+          <span aria-hidden="true">↗</span>
         </a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação"
+          aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="nav-toggle__lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
       </div>
-
-      <div class="footer-socials mb-4">
-        <a href="https://github.com/EduAugustoM" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
-        <a href="https://linkedin.com/in/eduardo-augusto-mendes" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-      </div>
-
-      <div class="copyright-text">
-        <p class="mb-0">
-          © Copyright 2026 &nbsp;|&nbsp; Design by <strong>Eduardo Augusto</strong>
-        </p>
-      </div>
-
     </div>
-  </section>
+  </header>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center">
-    <i class="bi bi-arrow-up-short"></i>
+  <!-- Drawer Mobile -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <span class="mono">Navegação</span>
+      <button type="button" class="mobile-drawer__close" id="drawerClose" aria-label="Fechar menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__nav" aria-label="Links do menu mobile">
+      <a class="mobile-drawer__link" href="#inicio"><span>Início</span><span class="mono">00</span></a>
+      <a class="mobile-drawer__link" href="#sobre"><span>Sobre</span><span class="mono">01</span></a>
+      <a class="mobile-drawer__link" href="#portfolio"><span>Portfólio</span><span class="mono">02</span></a>
+      <a class="mobile-drawer__link" href="#resumo"><span>Trajetória</span><span class="mono">03</span></a>
+      <a class="mobile-drawer__link" href="#servicos"><span>Serviços</span><span class="mono">04</span></a>
+      <a class="mobile-drawer__link" href="#contato"><span>Contato</span><span class="mono">05</span></a>
+    </nav>
+
+    <div class="mobile-drawer__footer">
+      <a href="assets/pdf/Curriculo-Eduardo.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+        Baixar Currículo (PDF) ↗
+      </a>
+      <a href="https://wa.me/5564992008086" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <main id="conteudo">
+    <!-- ====================================================================
+         HERO — Prancha Editorial
+         ==================================================================== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-meta-bar mono">
+          <span class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            Disponível para projetos &amp; oportunidades
+          </span>
+          <span>Santa Helena de Goiás, GO · 17°48'28.5"S 50°35'23.8"W</span>
+          <span class="tabular">Portfólio · Ed. 2026</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="mono hero-fade" style="color: var(--text-muted); margin-bottom: 1rem;">
+              Olá, seja bem-vindo — Eu sou
+            </p>
+
+            <h1 id="hero-heading" class="hero-headline">
+              <span class="hero-reveal-line hero-reveal-line--1"><span>Eduardo</span></span>
+              <span class="hero-reveal-line hero-reveal-line--2"><span>Augusto<span
+                    class="hero-accent-mark">.</span></span></span>
+            </h1>
+
+            <p class="hero-lead hero-fade">
+              Engenheiro Civil em transição estratégica para Tecnologia e Ciência de Dados — unindo rigor estrutural,
+              lógica analítica e design visual para construir soluções funcionais.
+            </p>
+
+            <ul class="hero-disciplines hero-fade" aria-label="Áreas de atuação">
+              <li class="tag">Engenharia Civil</li>
+              <li class="tag">Ciência de Dados</li>
+              <li class="tag">Desenvolvimento</li>
+              <li class="tag">Design Visual</li>
+            </ul>
+
+            <div class="hero-actions hero-fade">
+              <a href="#portfolio" class="btn btn--primary">
+                Explorar projetos
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a href="#contato" class="btn btn--secondary">
+                Iniciar conversa
+              </a>
+
+              <div class="hero-socials" aria-label="Redes sociais">
+                <a href="https://github.com/EduAugustoM" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                  aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                  </svg>
+                </a>
+                <a href="https://linkedin.com/in/eduardo-augusto-mendes" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="LinkedIn">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.14V21h-4v-5.59c0-1.33-.02-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95V21h-4V9Z" />
+                  </svg>
+                </a>
+                <a href="https://www.behance.net/eduardo_augusto" target="_blank" rel="noopener noreferrer"
+                  class="icon-btn" aria-label="Behance">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M8.84 10.89c1.25-.45 1.97-1.45 1.97-2.8 0-2.19-1.64-3.34-4.27-3.34H1v14.5h5.82c2.88 0 4.65-1.44 4.65-3.96 0-1.87-.87-3.04-2.63-3.4ZM3.97 7.12h2.25c1.1 0 1.76.49 1.76 1.45 0 .99-.64 1.52-1.76 1.52H3.97V7.12Zm2.51 9.75H3.97v-3.51h2.54c1.31 0 2.04.6 2.04 1.77 0 1.2-.74 1.74-2.07 1.74ZM14.66 6.4h5.72v1.6h-5.72V6.4Zm2.94 2.66c-3.16 0-5.17 2.24-5.17 5.36 0 3.24 2.02 5.32 5.3 5.32 2.41 0 4.19-1.15 4.8-3.15h-2.57c-.35.72-1.12 1.15-2.14 1.15-1.56 0-2.56-.94-2.66-2.57h7.56c.07-.37.1-.77.1-1.16 0-2.99-1.91-4.95-5.22-4.95Zm-2.42 4.24c.19-1.41 1.07-2.25 2.41-2.25 1.37 0 2.2.83 2.34 2.25h-4.75Z" />
+                  </svg>
+                </a>
+                <a href="https://wa.me/5564992008086" target="_blank" rel="noopener noreferrer" class="icon-btn"
+                  aria-label="WhatsApp">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.08c-.24.69-1.41 1.31-1.96 1.39-.51.07-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.33 2.39 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.41Z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-portrait">
+            <div class="hero-portrait__frame">
+              <img src="assets/images/opt/rosto-480.webp"
+                srcset="assets/images/opt/rosto-480.webp 480w, assets/images/opt/rosto-900.webp 900w"
+                sizes="(max-width: 900px) 340px, 380px" width="480" height="640" alt="Retrato de Eduardo Augusto"
+                fetchpriority="high">
+            </div>
+            <figcaption class="hero-portrait__caption mono">
+              <span>Fig. 01 — Retrato</span>
+              <span class="tabular">3:4 · SHGO</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         01 — SOBRE & STACK TÉCNICO INTERATIVO
+         ==================================================================== -->
+    <section id="sobre" class="section" aria-labelledby="sobre-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index mono">
+            <span class="section-index__num">01</span>
+            <span>/ Sobre</span>
+          </div>
+          <div>
+            <h2 id="sobre-heading" class="section-title">Precisão de engenharia aplicada a dados e produto digital.</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p class="about-lead">
+              Profissional híbrido que combina lógica de dados e visão estética para transformar problemas complexos em
+              soluções funcionais e intuitivas.
+            </p>
+
+            <div class="about-body prose">
+              <p>
+                Engenheiro Civil com sólida experiência em detalhamento de projetos e orçamentos, atualmente em
+                transição estratégica para Tecnologia da Informação e Ciência de Dados. Residente em Santa Helena de
+                Goiás, trago a disciplina analítica e a precisão técnica da engenharia para o universo digital.
+              </p>
+              <p>
+                Desde 2023, dedico-me a uma dupla formação acadêmica, cursando Sistemas de Informação na Universidade
+                Estadual de Goiás (UEG) e Ciência de Dados na XP Educação. Atuo de ponta a ponta entre dados, código e
+                interface — unindo Python, SQL, Power BI, desenvolvimento web e design visual (Figma e Adobe Suite).
+              </p>
+              <p>
+                Minha atuação é orientada por metodologias ágeis como Scrum e Kanban, com perfil investigativo,
+                detalhista e colaborativo para integrar equipes multidisciplinares.
+              </p>
+            </div>
+
+            <dl class="facts-grid">
+              <div class="fact-item">
+                <dt class="mono">Nome completo</dt>
+                <dd>Eduardo Augusto de Oliveira Mendes</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="mono">Nascimento</dt>
+                <dd class="tabular">04/09/1995</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="mono">Formação</dt>
+                <dd>Engenharia Civil, Sistemas de Informação e Ciência de Dados</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="mono">Metodologias</dt>
+                <dd>Scrum, Kanban &amp; entregas iterativas</dd>
+              </div>
+            </dl>
+
+            <div class="languages-bar" aria-label="Idiomas">
+              <div class="lang-chip"><strong>Português</strong> <span>Nativo</span></div>
+              <div class="lang-chip"><strong>Inglês</strong> <span>Avançado · B2</span></div>
+              <div class="lang-chip"><strong>Espanhol</strong> <span>Básico</span></div>
+            </div>
+          </div>
+
+          <!-- Painel de Stack Técnico com filtro interativo por área -->
+          <div class="skills-panel" aria-labelledby="skills-heading">
+            <div class="skills-panel__head">
+              <div>
+                <h3 id="skills-heading" style="font-size: 1.2rem;">Stack Técnico</h3>
+                <p class="mono" style="color: var(--text-muted); margin-top: 0.25rem;" id="skillsCount">24 ferramentas ·
+                  4 áreas</p>
+              </div>
+            </div>
+
+            <div class="segmented" data-segmented="skills" role="tablist" aria-label="Filtrar competências por área">
+              <span class="segmented__indicator" aria-hidden="true"></span>
+              <button type="button" class="segmented__btn is-active" role="tab" aria-selected="true"
+                data-filter="all">Todas</button>
+              <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+                data-filter="dados">Dados</button>
+              <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+                data-filter="dev">Dev</button>
+              <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+                data-filter="design">Design</button>
+              <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+                data-filter="eng">Engenharia</button>
+            </div>
+
+            <ul class="skills-list" id="skillsList">
+              <!-- Dados -->
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">Excel</span><span
+                  class="skill-row__level" data-level="avancado">Avançado</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">Python</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">Power BI</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">MySQL</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">MongoDB</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">ETL</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">Linguagem R</span><span
+                  class="skill-row__level">Básico</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">Scikit-learn</span><span
+                  class="skill-row__level">Básico</span></li>
+              <li class="skill-row" data-cat="dados"><span class="skill-row__name">Google Analytics</span><span
+                  class="skill-row__level">Básico</span></li>
+              <!-- Dev -->
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">JavaScript</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">HTML5</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">CSS3</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">Linux</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">Linguagem C</span><span
+                  class="skill-row__level">Básico</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">Java</span><span
+                  class="skill-row__level">Básico</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">AWS</span><span
+                  class="skill-row__level">Básico</span></li>
+              <li class="skill-row" data-cat="dev"><span class="skill-row__name">Docker</span><span
+                  class="skill-row__level">Básico</span></li>
+              <!-- Design -->
+              <li class="skill-row" data-cat="design"><span class="skill-row__name">Photoshop</span><span
+                  class="skill-row__level" data-level="avancado">Avançado</span></li>
+              <li class="skill-row" data-cat="design"><span class="skill-row__name">Figma</span><span
+                  class="skill-row__level" data-level="avancado">Avançado</span></li>
+              <li class="skill-row" data-cat="design"><span class="skill-row__name">Illustrator</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <li class="skill-row" data-cat="design"><span class="skill-row__name">Canva</span><span
+                  class="skill-row__level">Intermediário</span></li>
+              <!-- Engenharia -->
+              <li class="skill-row" data-cat="eng"><span class="skill-row__name">AutoCAD</span><span
+                  class="skill-row__level" data-level="avancado">Avançado</span></li>
+              <li class="skill-row" data-cat="eng"><span class="skill-row__name">Revit</span><span
+                  class="skill-row__level" data-level="avancado">Avançado</span></li>
+              <li class="skill-row" data-cat="eng"><span class="skill-row__name">SketchUp</span><span
+                  class="skill-row__level">Intermediário</span></li>
+            </ul>
+
+            <div class="skills-panel__foot">
+              <span class="mono" style="color: var(--text-muted);">Documento completo</span>
+              <a href="assets/pdf/Curriculo-Eduardo.pdf" target="_blank" rel="noopener noreferrer"
+                class="btn btn--primary btn--sm">
+                Baixar Currículo (PDF) ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 — PORTFÓLIO (PROTAGONISTA)
+         ==================================================================== -->
+    <section id="portfolio" class="section section--alt" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index mono">
+            <span class="section-index__num">02</span>
+            <span>/ Portfólio</span>
+          </div>
+          <div>
+            <h2 id="portfolio-heading" class="section-title">Projetos selecionados.</h2>
+            <p class="section-subtitle">
+              Trabalhos reais que atravessam análise de dados, visualização arquitetônica e identidade visual.
+            </p>
+          </div>
+        </div>
+
+        <div class="portfolio-toolbar">
+          <div class="segmented" data-segmented="portfolio" role="tablist" aria-label="Filtrar projetos por disciplina">
+            <span class="segmented__indicator" aria-hidden="true"></span>
+            <button type="button" class="segmented__btn is-active" role="tab" aria-selected="true"
+              data-filter="all">Todos</button>
+            <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+              data-filter="dados">Dados</button>
+            <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+              data-filter="arquitetura">Arquitetura</button>
+            <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+              data-filter="design">Design</button>
+          </div>
+          <span class="mono tabular portfolio-count" id="portfolioCount">06 projetos</span>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Projeto 01 — Destaque -->
+          <article class="project-card project-card--featured" data-cat="dados">
+            <a href="https://github.com/EduAugustoM/deploy-ranqueamento-acoes" target="_blank" rel="noopener noreferrer"
+              class="project-card__link">
+              <div class="project-card__media reveal-media">
+                <img src="assets/images/opt/ranqueamento-acoes-546.webp" width="546" height="657"
+                  alt="Interface do sistema de ranqueamento de ações com gráficos de cotações" loading="lazy">
+              </div>
+              <div class="project-card__meta mono">
+                <span>Análise de Dados · Python &amp; Streamlit</span>
+                <span class="tabular">01</span>
+              </div>
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Ranqueamento de Ações</h3>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="project-card__desc">
+                Monitor interativo em Python, Pandas e Plotly para ranquear ações com base em indicadores
+                fundamentalistas, integrando dados via API para apoio à tomada de decisão.
+              </p>
+            </a>
+          </article>
+
+          <!-- Projeto 02 — Destaque -->
+          <article class="project-card project-card--featured" data-cat="arquitetura">
+            <a href="https://www.behance.net/gallery/241617587/Casa-Unus-Visualizacao-Arquitetonica" target="_blank"
+              rel="noopener noreferrer" class="project-card__link">
+              <div class="project-card__media reveal-media">
+                <img src="assets/images/opt/casa-unus-640.webp"
+                  srcset="assets/images/opt/casa-unus-640.webp 640w, assets/images/opt/casa-unus-1080.webp 1080w"
+                  sizes="(max-width: 640px) 100vw, 50vw" width="640" height="853"
+                  alt="Render arquitetônico da fachada da Casa Unus desenvolvida em Revit" loading="lazy">
+              </div>
+              <div class="project-card__meta mono">
+                <span>Projeto Arquitetônico · Revit &amp; Render</span>
+                <span class="tabular">02</span>
+              </div>
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Casa Unus — Visualização Arquitetônica</h3>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="project-card__desc">
+                Projeto arquitetônico completo desenvolvido no Revit, reunindo plantas, cortes, fachadas e renderizações
+                fotorrealistas para apresentação executiva.
+              </p>
+            </a>
+          </article>
+
+          <!-- Projeto 03 -->
+          <article class="project-card" data-cat="design">
+            <a href="https://www.behance.net/gallery/237733473/Nuvina-Clinica-Pediatrica-Identidade-Visual"
+              target="_blank" rel="noopener noreferrer" class="project-card__link">
+              <div class="project-card__media reveal-media">
+                <img src="assets/images/opt/identidade-visual-640.webp"
+                  srcset="assets/images/opt/identidade-visual-640.webp 640w, assets/images/opt/identidade-visual-1080.webp 1080w"
+                  sizes="(max-width: 640px) 100vw, 33vw" width="640" height="800"
+                  alt="Identidade visual da clínica pediátrica Nuvina" loading="lazy">
+              </div>
+              <div class="project-card__meta mono">
+                <span>Design de Marcas</span>
+                <span class="tabular">03</span>
+              </div>
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Nuvina — Identidade Visual</h3>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="project-card__desc">
+                Sistema completo de identidade visual para clínica pediátrica: logotipo, tipografia, paleta de cores e
+                aplicações alinhadas aos valores da marca.
+              </p>
+            </a>
+          </article>
+
+          <!-- Projeto 04 -->
+          <article class="project-card" data-cat="design">
+            <a href="https://www.instagram.com/sensyris" target="_blank" rel="noopener noreferrer"
+              class="project-card__link">
+              <div class="project-card__media reveal-media">
+                <img src="assets/images/opt/social-media-640.webp"
+                  srcset="assets/images/opt/social-media-640.webp 640w, assets/images/opt/social-media-1080.webp 1080w"
+                  sizes="(max-width: 640px) 100vw, 33vw" width="640" height="800"
+                  alt="Peças de design para redes sociais da marca Sensyris" loading="lazy">
+              </div>
+              <div class="project-card__meta mono">
+                <span>Design Social Media</span>
+                <span class="tabular">04</span>
+              </div>
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Artes para Mídias Sociais</h3>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="project-card__desc">
+                Direção de arte e conteúdos visuais para mídias digitais voltados à divulgação estratégica de produtos,
+                serviços e posicionamento de marca.
+              </p>
+            </a>
+          </article>
+
+          <!-- Projeto 05 -->
+          <article class="project-card" data-cat="design">
+            <a href="https://www.behance.net/gallery/235881329/Carrossis-Social-Media-Diversos" target="_blank"
+              rel="noopener noreferrer" class="project-card__link">
+              <div class="project-card__media reveal-media">
+                <img src="assets/images/opt/carrosseis-640.webp"
+                  srcset="assets/images/opt/carrosseis-640.webp 640w, assets/images/opt/carrosseis-1080.webp 1080w"
+                  sizes="(max-width: 640px) 100vw, 33vw" width="640" height="853"
+                  alt="Série de carrosséis editoriais para redes sociais" loading="lazy">
+              </div>
+              <div class="project-card__meta mono">
+                <span>Carrosséis Editoriais</span>
+                <span class="tabular">05</span>
+              </div>
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Carrosséis Social Media</h3>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="project-card__desc">
+                Desenvolvimento de carrosséis para mídias digitais que transmitem visibilidade e engajamento com ritmo
+                editorial e hierarquia clara.
+              </p>
+            </a>
+          </article>
+
+          <!-- Projeto 06 -->
+          <article class="project-card" data-cat="design">
+            <a href="https://www.behance.net/gallery/235924305/Cardapio-de-Natal-2024-Bendito-o-Doce" target="_blank"
+              rel="noopener noreferrer" class="project-card__link">
+              <div class="project-card__media reveal-media">
+                <img src="assets/images/opt/menu-natal-640.webp"
+                  srcset="assets/images/opt/menu-natal-640.webp 640w, assets/images/opt/menu-natal-1080.webp 1080w"
+                  sizes="(max-width: 640px) 100vw, 33vw" width="640" height="1138"
+                  alt="Capa do cardápio de Natal da confeitaria Bendito o Doce" loading="lazy">
+              </div>
+              <div class="project-card__meta mono">
+                <span>Menu Personalizado</span>
+                <span class="tabular">06</span>
+              </div>
+              <div class="project-card__title-row">
+                <h3 class="project-card__title">Menu de Natal — Bendito o Doce</h3>
+                <span class="project-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p class="project-card__desc">
+                Cardápio sazonal criado para confeitaria local, combinando diagramação limpa e identidade festiva para
+                impulsionar encomendas de fim de ano.
+              </p>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 — TRAJETÓRIA & CERTIFICAÇÕES (ABAS INTERATIVAS)
+         ==================================================================== -->
+    <section id="resumo" class="section" aria-labelledby="resumo-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index mono">
+            <span class="section-index__num">03</span>
+            <span>/ Trajetória</span>
+          </div>
+          <div>
+            <h2 id="resumo-heading" class="section-title">Formação, experiência e credenciais.</h2>
+            <p class="section-subtitle">
+              Os marcos profissionais, graduações e certificações que construíram minha base multidisciplinar.
+            </p>
+          </div>
+        </div>
+
+        <div class="resume-controls">
+          <div class="segmented" data-segmented="resume" role="tablist"
+            aria-label="Alternar entre trajetória e certificações">
+            <span class="segmented__indicator" aria-hidden="true"></span>
+            <button type="button" class="segmented__btn is-active" role="tab" aria-selected="true"
+              aria-controls="panel-trajetoria" data-tab="panel-trajetoria">
+              Experiência &amp; Formação
+            </button>
+            <button type="button" class="segmented__btn" role="tab" aria-selected="false"
+              aria-controls="panel-certificacoes" data-tab="panel-certificacoes">
+              Certificações &amp; Cursos (10)
+            </button>
+          </div>
+        </div>
+
+        <!-- Painel 1: Experiência & Formação -->
+        <div id="panel-trajetoria" class="resume-panel" role="tabpanel">
+          <div class="timeline-columns">
+            <div>
+              <h3 class="timeline-group__title">
+                <span style="color: var(--accent);">●</span> Experiência Profissional
+              </h3>
+              <ol class="timeline-list">
+                <li class="timeline-entry">
+                  <div class="timeline-entry__meta mono tabular">
+                    <span>Jun 2021 — Atual</span>
+                    <span>Autônomo</span>
+                  </div>
+                  <h4 class="timeline-entry__title">Profissional Autônomo (Freelancer)</h4>
+                  <p class="timeline-entry__org">Projetos de Engenharia, Tecnologia &amp; Design</p>
+                  <p class="timeline-entry__desc">
+                    Atuação independente em projetos multidisciplinares que vão da engenharia civil à informática:
+                    projetos arquitetônicos, landing pages, artigos científicos, monitoria acadêmica e materiais visuais
+                    como logotipos, peças para redes sociais e infográficos.
+                  </p>
+                </li>
+
+                <li class="timeline-entry">
+                  <div class="timeline-entry__meta mono tabular">
+                    <span>Dez 2020 — Fev 2021</span>
+                    <span>Setor Público</span>
+                  </div>
+                  <h4 class="timeline-entry__title">Estágio em Engenharia Civil</h4>
+                  <p class="timeline-entry__org">Prefeitura Municipal</p>
+                  <p class="timeline-entry__desc">
+                    Atendimento ao público, análise prévia de documentação técnica do setor de engenharia, elaboração de
+                    alvarás de construção, termos de habite-se, numeração predial e processos de desmembramento e
+                    remembramento de lotes, além do controle de documentos recebidos e enviados via sistema PRODATA.
+                  </p>
+                </li>
+
+                <li class="timeline-entry">
+                  <div class="timeline-entry__meta mono tabular">
+                    <span>Ago 2013 — Jun 2015</span>
+                    <span>Operações &amp; TI</span>
+                  </div>
+                  <h4 class="timeline-entry__title">Auxiliar Administrativo</h4>
+                  <p class="timeline-entry__org">Transcargas</p>
+                  <p class="timeline-entry__desc">
+                    Suporte administrativo e operacional: organização de arquivos, gestão de planilhas, cadastro de
+                    motoristas e lançamento de notas fiscais. Também atuei com montagem, manutenção de computadores,
+                    instalação de softwares e suporte técnico de TI.
+                  </p>
+                </li>
+              </ol>
+            </div>
+
+            <div>
+              <h3 class="timeline-group__title">
+                <span style="color: var(--accent);">●</span> Formação Acadêmica
+              </h3>
+              <ol class="timeline-list">
+                <li class="timeline-entry">
+                  <div class="timeline-entry__meta mono tabular">
+                    <span>Fev 2023 — Dez 2026</span>
+                    <span>Bacharelado · Em andamento</span>
+                  </div>
+                  <h4 class="timeline-entry__title">Sistemas de Informação</h4>
+                  <p class="timeline-entry__org">Universidade Estadual de Goiás (UEG)</p>
+                  <p class="timeline-entry__desc">
+                    Graduação presencial focada em engenharia de software, algoritmos, banco de dados e arquitetura de
+                    sistemas — onde também atuei como monitor bolsista e pesquisador em iniciação científica.
+                  </p>
+                </li>
+
+                <li class="timeline-entry">
+                  <div class="timeline-entry__meta mono tabular">
+                    <span>Fev 2023 — Dez 2026</span>
+                    <span>Bacharelado · Em andamento</span>
+                  </div>
+                  <h4 class="timeline-entry__title">Ciência de Dados</h4>
+                  <p class="timeline-entry__org">XP Educação</p>
+                  <p class="timeline-entry__desc">
+                    Formação voltada para estatística aplicada, análise exploratória, pipelines de dados e aprendizado
+                    de máquina, conectando afinidade com matemática à transformação de dados em decisões.
+                  </p>
+                </li>
+
+                <li class="timeline-entry">
+                  <div class="timeline-entry__meta mono tabular">
+                    <span>Fev 2016 — Jul 2021</span>
+                    <span>Bacharelado · Concluído</span>
+                  </div>
+                  <h4 class="timeline-entry__title">Engenharia Civil</h4>
+                  <p class="timeline-entry__org">Instituto Federal Goiano</p>
+                  <p class="timeline-entry__desc">
+                    Base sólida em cálculo estrutural, planejamento, detalhamento técnico e orçamentação — consolidando
+                    visão sistêmica e rigor na execução de projetos complexos.
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Painel 2: Índice Interativo de Certificações & Cursos -->
+        <div id="panel-certificacoes" class="resume-panel" role="tabpanel" hidden>
+          <div class="certs-list" data-accordion>
+            <div class="accordion-item is-open">
+              <button type="button" class="accordion-trigger" aria-expanded="true">
+                <span class="accordion-trigger__index mono tabular">Jan 2026</span>
+                <span>
+                  <span class="accordion-trigger__title">KRIA — Criatividade &amp; Inovação</span>
+                  <span class="accordion-trigger__sub">Perestroika · Criatividade</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Curso de criatividade KRIA da Perestroika, com foco em repertório,
+                      resolução criativa de problemas e estímulo a ideias inovadoras.</p>
+                    <a href="assets/pdf/Certificado de Kria.pdf" target="_blank" rel="noopener noreferrer"
+                      class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Dez 2025</span>
+                <span>
+                  <span class="accordion-trigger__title">Proficiência em Inglês</span>
+                  <span class="accordion-trigger__sub">Voxy · Idioma</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Proficiência intermediária certificada pelo Voxy, avaliando
+                      leitura, escrita e conversação em contextos profissionais.</p>
+                    <a href="https://app.voxy.com/certificates/proficiency-test/693b391c4c69ed6da29e5065"
+                      target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Nov 2025</span>
+                <span>
+                  <span class="accordion-trigger__title">Iniciação Científica</span>
+                  <span class="accordion-trigger__sub">UEG · Pesquisa em IA</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Pesquisa sobre consistência e variação nas respostas de
+                      inteligências artificiais, envolvendo coleta estruturada e análise crítica de dados.</p>
+                    <a href="assets/pdf/Certificado - Iniciação Científica - Eduardo Augusto de Oliveira Mendes pdf-D4Sign.pdf"
+                      target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Out 2025</span>
+                <span>
+                  <span class="accordion-trigger__title">Imersão IA</span>
+                  <span class="accordion-trigger__sub">Alura · Inteligência Artificial</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Imersão prática em Inteligência Artificial, abordando fundamentos,
+                      engenharia de prompts e aplicações reais em produtos digitais.</p>
+                    <a href="https://cursos.alura.com.br/user/eeduardoaugusto/immersion/certificate/93109"
+                      target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Jan 2025</span>
+                <span>
+                  <span class="accordion-trigger__title">Monitor Bolsista — Algoritmos e Programação</span>
+                  <span class="accordion-trigger__sub">UEG · Docência &amp; Lógica</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Monitoria acadêmica na disciplina de Algoritmos e Programação,
+                      apoiando estudantes no desenvolvimento de lógica e resolução de exercícios.</p>
+                    <a href="assets/pdf/Eduardo Augusto de Oliveira Mendes - Monitoria.pdf" target="_blank"
+                      rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Jun 2024</span>
+                <span>
+                  <span class="accordion-trigger__title">Trilha Coders — Engenharia de Dados</span>
+                  <span class="accordion-trigger__sub">Ada Tech · 16h</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Trilha de 16 horas em Engenharia de Dados focada em integração,
+                      transformação e processamento de dados.</p>
+                    <a href="https://ada.tech/certificado?code=eee8d24f-d687-a2f9-cff4-6b265e1fb106" target="_blank"
+                      rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Mar 2024</span>
+                <span>
+                  <span class="accordion-trigger__title">Vem Ser Tech — Dados</span>
+                  <span class="accordion-trigger__sub">Ada Tech · 324h</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Formação intensiva na área de dados com carga horária total de 324
+                      horas, cobrindo lógica de programação, bancos de dados e Power BI.</p>
+                    <a href="https://ada.tech/certificado?code=3f0a5269-58c4-4ef3-8c6f-7b19b85438f2" target="_blank"
+                      rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Set 2023</span>
+                <span>
+                  <span class="accordion-trigger__title">Potência Tech | Ciência de Dados</span>
+                  <span class="accordion-trigger__sub">iFood / DIO · Ciência de Dados</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Aprofundamento em metodologias para estruturar informações de forma
+                      eficiente, modelagem analítica e fluxos de dados.</p>
+                    <a href="assets/pdf/certificado_ifoodDio.pdf" target="_blank" rel="noopener noreferrer"
+                      class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Jul 2023</span>
+                <span>
+                  <span class="accordion-trigger__title">Versionamento de Código com Git e GitHub</span>
+                  <span class="accordion-trigger__sub">Desenvolvimento · Concluído</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Curso prático sobre controle de versão, repositórios, commits,
+                      branches e colaboração em projetos de software.</p>
+                    <span class="tag">Concluído · 2023</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span class="accordion-trigger__index mono tabular">Jun 2023</span>
+                <span>
+                  <span class="accordion-trigger__title">Google Data Analytics (PT)</span>
+                  <span class="accordion-trigger__sub">Google / Coursera · 240h</span>
+                </span>
+                <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel">
+                <div class="accordion-panel__inner">
+                  <div class="accordion-panel__content">
+                    <p class="accordion-panel__text">Certificação profissional completa abordando desde a formulação de
+                      perguntas de negócio até visualização de dados e programação em R.</p>
+                    <a href="https://www.coursera.org/account/accomplishments/professional-cert/GDSCFNSRTV6X"
+                      target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Ver certificado ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 — SERVIÇOS (LISTA EDITORIAL INTERATIVA 01–06)
+         ==================================================================== -->
+    <section id="servicos" class="section section--alt" aria-labelledby="servicos-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index mono">
+            <span class="section-index__num">04</span>
+            <span>/ Serviços</span>
+          </div>
+          <div>
+            <h2 id="servicos-heading" class="section-title">Como posso ajudar seu projeto.</h2>
+            <p class="section-subtitle">
+              Combinando engenharia, dados e design para tirar projetos do papel com clareza técnica e acabamento
+              visual.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-list" data-accordion>
+          <div class="accordion-item is-open">
+            <button type="button" class="accordion-trigger" aria-expanded="true">
+              <span class="accordion-trigger__index mono tabular">01</span>
+              <span>
+                <span class="accordion-trigger__title">Análise de Dados &amp; BI</span>
+                <span class="accordion-trigger__sub">Python · SQL · Power BI · Excel</span>
+              </span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div>
+                    <p class="accordion-panel__text">
+                      Coleta, tratamento e análise exploratória de dados para transformar planilhas e bases brutas em
+                      dashboards claros e insights acionáveis para tomada de decisão.
+                    </p>
+                    <div class="service-deliverables">
+                      <span class="tag">Dashboards Power BI</span>
+                      <span class="tag">Automação Python</span>
+                      <span class="tag">Modelagem SQL</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/5564992008086?text=Ol%C3%A1%20Eduardo%2C%20tenho%20interesse%20em%20An%C3%A1lise%20de%20Dados%20e%20BI."
+                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                    Solicitar proposta ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-trigger__index mono tabular">02</span>
+              <span>
+                <span class="accordion-trigger__title">Desenvolvimento Web</span>
+                <span class="accordion-trigger__sub">HTML · CSS · JavaScript · UI</span>
+              </span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div>
+                    <p class="accordion-panel__text">
+                      Criação de sites responsivos, landing pages de alta conversão e portfólios modernos com foco em
+                      performance, acessibilidade e identidade visual consistente.
+                    </p>
+                    <div class="service-deliverables">
+                      <span class="tag">Landing Pages</span>
+                      <span class="tag">Sites Institucionais</span>
+                      <span class="tag">Design Responsivo</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/5564992008086?text=Ol%C3%A1%20Eduardo%2C%20tenho%20interesse%20em%20Desenvolvimento%20Web."
+                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                    Solicitar proposta ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-trigger__index mono tabular">03</span>
+              <span>
+                <span class="accordion-trigger__title">Projetos Arquitetônicos</span>
+                <span class="accordion-trigger__sub">Revit · AutoCAD · Detalhamento</span>
+              </span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div>
+                    <p class="accordion-panel__text">
+                      Elaboração de projetos residenciais e comerciais com foco em funcionalidade, estética e
+                      detalhamento técnico completo para aprovação e execução em obra.
+                    </p>
+                    <div class="service-deliverables">
+                      <span class="tag">Modelagem BIM (Revit)</span>
+                      <span class="tag">Plantas &amp; Cortes</span>
+                      <span class="tag">Orçamentos</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/5564992008086?text=Ol%C3%A1%20Eduardo%2C%20tenho%20interesse%20em%20Projetos%20Arquitet%C3%B4nicos."
+                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                    Solicitar proposta ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-trigger__index mono tabular">04</span>
+              <span>
+                <span class="accordion-trigger__title">Renderizações 3D</span>
+                <span class="accordion-trigger__sub">Visualização Arquitetônica &amp; Interiores</span>
+              </span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div>
+                    <p class="accordion-panel__text">
+                      Produção de imagens 3D fotorrealistas para arquitetura, interiores e produtos, elevando a clareza
+                      e o impacto visual na apresentação para clientes.
+                    </p>
+                    <div class="service-deliverables">
+                      <span class="tag">Fachadas</span>
+                      <span class="tag">Interiores</span>
+                      <span class="tag">Apresentação Comercial</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/5564992008086?text=Ol%C3%A1%20Eduardo%2C%20tenho%20interesse%20em%20Renderiza%C3%A7%C3%B5es%203D."
+                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                    Solicitar proposta ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-trigger__index mono tabular">05</span>
+              <span>
+                <span class="accordion-trigger__title">Design de Marcas</span>
+                <span class="accordion-trigger__sub">Branding · Identidade Visual · Figma</span>
+              </span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div>
+                    <p class="accordion-panel__text">
+                      Construção de identidades visuais memoráveis: logotipo, sistema tipográfico, paleta cromática e
+                      manual de aplicações para posicionar seu negócio com clareza.
+                    </p>
+                    <div class="service-deliverables">
+                      <span class="tag">Logotipo</span>
+                      <span class="tag">Manual de Marca</span>
+                      <span class="tag">Papelaria &amp; Digital</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/5564992008086?text=Ol%C3%A1%20Eduardo%2C%20tenho%20interesse%20em%20Design%20de%20Marcas."
+                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                    Solicitar proposta ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-trigger__index mono tabular">06</span>
+              <span>
+                <span class="accordion-trigger__title">Design Social Media</span>
+                <span class="accordion-trigger__sub">Carrosséis · Campanhas · Direção Visual</span>
+              </span>
+              <span class="accordion-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <div class="accordion-panel__content">
+                  <div>
+                    <p class="accordion-panel__text">
+                      Criação de artes, carrosséis e materiais gráficos estratégicos para redes sociais e campanhas
+                      digitais, mantendo consistência estética e foco em engajamento.
+                    </p>
+                    <div class="service-deliverables">
+                      <span class="tag">Carrosséis</span>
+                      <span class="tag">Menus &amp; Catálogos</span>
+                      <span class="tag">Templates</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/5564992008086?text=Ol%C3%A1%20Eduardo%2C%20tenho%20interesse%20em%20Design%20Social%20Media."
+                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                    Solicitar proposta ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CITAÇÃO EDITORIAL
+         ==================================================================== -->
+    <section class="quote-section" aria-label="Citação inspiradora">
+      <div class="container">
+        <figure class="quote-box">
+          <span class="mono" style="color: var(--accent);">Nota de referência</span>
+          <blockquote>
+            “Estude a ciência da arte. Estude a arte da ciência. Desenvolva seus sentidos — especialmente aprenda como
+            ver. Perceba que tudo se conecta a todo o resto.”
+          </blockquote>
+          <figcaption class="mono">— Leonardo da Vinci</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       05 — CONTATO & RODAPÉ
+       ==================================================================== -->
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="mono" style="color: var(--accent);">05 / Contato</span>
+          <h2 class="footer-title">Vamos construir algo juntos?</h2>
+        </div>
+
+        <div>
+          <p class="footer-lead">
+            Aberto a projetos freelance, consultorias e oportunidades em dados, desenvolvimento ou design. Será uma
+            honra poder ajudar.
+          </p>
+          <div class="footer-cta-group">
+            <a href="https://wa.me/5564992008086" target="_blank" rel="noopener noreferrer" class="btn btn--accent">
+              Enviar mensagem no WhatsApp ↗
+            </a>
+            <button type="button" class="btn btn--ghost-ink" id="copyEmailBtn" data-email="e.duardoaugusto@hotmail.com">
+              <span class="copy-label" id="copyEmailLabel">Copiar e-mail</span>
+            </button>
+          </div>
+          <p class="mono" style="color: var(--text-on-ink-muted); margin-top: 1rem;">
+            e.duardoaugusto@hotmail.com · (64) 99200-8086
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom mono">
+        <div>© 2026 Eduardo Augusto</div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="https://github.com/EduAugustoM" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/eduardo-augusto-mendes" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.behance.net/eduardo_augusto" target="_blank" rel="noopener noreferrer">Behance</a>
+          <a href="assets/pdf/Curriculo-Eduardo.pdf" target="_blank" rel="noopener noreferrer">Currículo PDF</a>
+        </nav>
+        <div class="footer-clock tabular" id="localClock" aria-label="Horário local em Santa Helena de Goiás">
+          SHGO · --:-- BRT
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#inicio" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
   </a>
 
+  <script src="assets/js/main.js" defer></script>
 </body>
+
 </html>

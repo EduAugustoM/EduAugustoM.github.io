@@ -1,194 +1,352 @@
-(function() {
-  "use strict";
+/* ==========================================================================
+   Main JS — Interações, Navegação, Segmented Controls, Acordeões e Motion
+   Referência: emilkowalski/skills (restraint, compositor-only, acessibilidade)
+   ========================================================================== */
 
-  /* * Configuração do Typed.js (Efeito de digitação)
-   */
-  const selectTyped = document.querySelector('.typed');
-  if (selectTyped) {
-    let typed_strings = selectTyped.getAttribute('data-typed-items');
-    typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
-      strings: typed_strings,
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 50,
-      backDelay: 2000
+(() => {
+  'use strict';
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ------------------------------------------------------------------------
+     1. Entrada coreografada única do Hero
+     ------------------------------------------------------------------------ */
+  function initHeroEntrance() {
+    const hero = document.querySelector('.hero');
+    if (!hero) return;
+
+    if (prefersReducedMotion) {
+      hero.classList.add('is-ready');
+      return;
+    }
+
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        hero.classList.add('is-ready');
+      });
     });
   }
 
-  // INICIA OS CONTADORES
-  window.addEventListener('load', () => {
-    initCounters();
-  });
+  /* ------------------------------------------------------------------------
+     2. Header Scroll State + Back-to-Top + ScrollSpy
+     ------------------------------------------------------------------------ */
+  function initNavigationState() {
+    const header = document.getElementById('siteHeader');
+    const backToTop = document.getElementById('backToTop');
+    const navLinks = document.querySelectorAll('.nav-desktop .nav-link, .mobile-drawer__link');
+    const sections = document.querySelectorAll('main section[id], footer[id]');
 
-  window.addEventListener('load', () => {
-    initCounters();  // Inicia contadores
-    initBackToTop(); // Inicia botão voltar ao topo
-  });
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (header) header.classList.toggle('is-scrolled', y > 24);
+      if (backToTop) backToTop.classList.toggle('is-visible', y > 480);
+    };
 
-})();
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
 
-/* * Lógica dos Sliders (Perfil e Skills)
- */
+    if ('IntersectionObserver' in window && sections.length) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const id = entry.target.id;
+            navLinks.forEach((link) => {
+              const matches = link.getAttribute('href') === `#${id}`;
+              link.classList.toggle('is-active', matches);
+            });
+          });
+        },
+        { rootMargin: '-30% 0px -55% 0px', threshold: 0 }
+      );
 
-// Função para o Slider de SKILLS (lado direito)
-function changeSkillSlide(slideIndex) {
-  // Pega todos os slides de skill e as bolinhas de skill
-  let slides = document.querySelectorAll(".skill-slide");
-  let dots = document.querySelectorAll(".skill-dot");
-
-  // Remove classe active de todos
-  slides.forEach((slide) => slide.classList.remove("active"));
-  dots.forEach((dot) => dot.classList.remove("active"));
-
-  // Ativa o slide selecionado
-  document.querySelector(`.skill-slide[data-skill-slide="${slideIndex}"]`).classList.add("active");
-  // Ativa a bolinha (array começa em 0)
-  dots[slideIndex - 1].classList.add("active");
-}
-
-// Função para o Slider de PERFIL (lado esquerdo)
-function changeProfileSlide(slideIndex) {
-  // Pega todos os slides de perfil e as bolinhas de perfil
-  let slides = document.querySelectorAll(".profile-slide");
-  let dots = document.querySelectorAll(".profile-dot");
-
-  // Remove classe active de todos
-  slides.forEach((slide) => slide.classList.remove("active"));
-  dots.forEach((dot) => dot.classList.remove("active"));
-
-  // Ativa o slide selecionado
-  document.querySelector(`.profile-slide[data-profile-slide="${slideIndex}"]`).classList.add("active");
-  // Ativa a bolinha
-  dots[slideIndex - 1].classList.add("active");
-}
-
-/* * Função para Controle dos Slides do Resumo
- * ID: O ID da div pai (ex: 'xp-group')
- * SlideIndex: O número do slide que deve aparecer
- */
-function changeResumeSlide(groupId, slideIndex) {
-  // 1. Pega o container principal do grupo
-  const groupContainer = document.getElementById(groupId);
-  
-  if (groupContainer) {
-    // 2. Seleciona todos os slides E todos os pontos DENTRO desse grupo
-    const slides = groupContainer.querySelectorAll('.resume-slide');
-    const dots = groupContainer.querySelectorAll('.dot');
-
-    // 3. Remove a classe 'active' de todo mundo desse grupo
-    slides.forEach(slide => slide.classList.remove('active'));
-    dots.forEach(dot => dot.classList.remove('active'));
-
-    // 4. Adiciona a classe 'active' apenas no slide e ponto clicado
-    // Nota: O seletor procura especificamente data-slide="x"
-    const targetSlide = groupContainer.querySelector(`.resume-slide[data-slide="${slideIndex}"]`);
-    if (targetSlide) {
-      targetSlide.classList.add('active');
-    }
-    
-    // Arrays começam em 0, então subtraímos 1 do index
-    if (dots[slideIndex - 1]) {
-      dots[slideIndex - 1].classList.add('active');
-    }
-  }
-}
-
-/* * Slider do Portfólio
- */
-function changePortfolioSlide(slideIndex) {
-  const container = document.getElementById('portfolio-slider-container');
-  const slides = container.querySelectorAll('.portfolio-slide');
-  const dots = document.querySelectorAll('.portfolio-dot');
-
-  // Esconde todos
-  slides.forEach(slide => slide.classList.remove('active'));
-  dots.forEach(dot => dot.classList.remove('active'));
-
-  // Mostra o escolhido
-  const targetSlide = container.querySelector(`.portfolio-slide[data-slide="${slideIndex}"]`);
-  if (targetSlide) {
-    targetSlide.classList.add('active');
-  }
-  
-  if (dots[slideIndex - 1]) {
-    dots[slideIndex - 1].classList.add('active');
-  }
-}
-
-/* * Slider de Serviços
- */
-function changeServiceSlide(slideIndex) {
-  const container = document.getElementById('services-slider-container');
-  const slides = container.querySelectorAll('.service-slide');
-  const dots = document.querySelectorAll('.service-dot');
-
-  // Oculta todos
-  slides.forEach(slide => slide.classList.remove('active'));
-  dots.forEach(dot => dot.classList.remove('active'));
-
-  // Mostra o ativo
-  const targetSlide = container.querySelector(`.service-slide[data-slide="${slideIndex}"]`);
-  if (targetSlide) {
-    targetSlide.classList.add('active');
-  }
-  
-  // Ativa a bolinha (array começa em 0)
-  if (dots[slideIndex - 1]) {
-    dots[slideIndex - 1].classList.add('active');
-  }
-}
-
-/* * Animação dos Contadores (Counter Up)
- */
-function initCounters() {
-  const counters = document.querySelectorAll('.counter-num');
-  const speed = 200; // Quanto maior, mais lento
-
-  const animate = (counter) => {
-    const value = +counter.getAttribute('data-target');
-    const data = +counter.innerText;
-    
-    const time = value / speed;
-    
-    if (data < value) {
-      counter.innerText = Math.ceil(data + time);
-      setTimeout(() => animate(counter), 20); // Chama a função novamente a cada 20ms
-    } else {
-      counter.innerText = value;
+      sections.forEach((sec) => observer.observe(sec));
     }
   }
 
-  // Observador para só disparar quando aparecer na tela
-  const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const counter = entry.target;
-        animate(counter);
-        observer.unobserve(counter); // Para de observar depois que animou
+  /* ------------------------------------------------------------------------
+     3. Menu Mobile Acessível (Drawer)
+     ------------------------------------------------------------------------ */
+  function initMobileDrawer() {
+    const toggle = document.getElementById('navToggle');
+    const drawer = document.getElementById('mobileDrawer');
+    const backdrop = document.getElementById('drawerBackdrop');
+    const closeBtn = document.getElementById('drawerClose');
+
+    if (!toggle || !drawer || !backdrop) return;
+
+    let isOpen = false;
+
+    const setOpen = (next) => {
+      isOpen = next;
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.setAttribute('aria-label', isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+      drawer.classList.toggle('is-open', isOpen);
+      drawer.setAttribute('aria-hidden', String(!isOpen));
+      backdrop.classList.toggle('is-open', isOpen);
+      document.body.classList.toggle('drawer-open', isOpen);
+
+      if (isOpen) {
+        closeBtn?.focus({ preventScroll: true });
+      } else {
+        toggle.focus({ preventScroll: true });
+      }
+    };
+
+    toggle.addEventListener('click', () => setOpen(!isOpen));
+    closeBtn?.addEventListener('click', () => setOpen(false));
+    backdrop.addEventListener('click', () => setOpen(false));
+
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (isOpen) setOpen(false);
+      });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && isOpen) {
+        setOpen(false);
       }
     });
-  }, { threshold: 0.5 }); // Dispara quando 50% do item estiver visível
 
-  counters.forEach(counter => {
-    observer.observe(counter);
-  });
-}
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 900 && isOpen) {
+        setOpen(false);
+      }
+    });
+  }
 
-/* * Controle do Botão Back to Top
- */
-function initBackToTop() {
-  const backToTopButton = document.querySelector('.back-to-top');
-  
-  const toggleBackToTop = () => {
-    if (window.scrollY > 100) { // Aparece após rolar 100px
-      backToTopButton.classList.add('active');
-    } else {
-      backToTopButton.classList.remove('active');
+  /* ------------------------------------------------------------------------
+     4. Segmented Controls com Pílula Deslizante (Skills, Portfólio, Resumo)
+     ------------------------------------------------------------------------ */
+  function initSegmentedControls() {
+    const groups = document.querySelectorAll('.segmented');
+
+    groups.forEach((group) => {
+      const buttons = Array.from(group.querySelectorAll('.segmented__btn'));
+      const indicator = group.querySelector('.segmented__indicator');
+      if (!buttons.length || !indicator) return;
+
+      const updateIndicator = (activeBtn) => {
+        const firstTop = buttons[0].offsetTop;
+        const isWrapped = buttons.some((b) => Math.abs(b.offsetTop - firstTop) > 4);
+        group.classList.toggle('is-wrapped', isWrapped);
+
+        if (isWrapped) return;
+        indicator.style.width = `${activeBtn.offsetWidth}px`;
+        indicator.style.transform = `translate3d(${activeBtn.offsetLeft}px, 0, 0)`;
+      };
+
+      const setActive = (btn) => {
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        updateIndicator(btn);
+        handleSegmentAction(group.dataset.segmented, btn);
+      };
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => setActive(btn));
+      });
+
+      const initial = buttons.find((b) => b.classList.contains('is-active')) || buttons[0];
+      updateIndicator(initial);
+
+      window.addEventListener('resize', () => {
+        const current = buttons.find((b) => b.classList.contains('is-active')) || buttons[0];
+        updateIndicator(current);
+      });
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => {
+          const current = buttons.find((b) => b.classList.contains('is-active')) || buttons[0];
+          updateIndicator(current);
+        });
+      }
+    });
+  }
+
+  function handleSegmentAction(type, btn) {
+    if (type === 'skills') {
+      const filter = btn.dataset.filter;
+      const items = document.querySelectorAll('#skillsList .skill-row');
+      const countEl = document.getElementById('skillsCount');
+      let visible = 0;
+
+      items.forEach((item) => {
+        const match = filter === 'all' || item.dataset.cat === filter;
+        item.hidden = !match;
+        if (match) visible += 1;
+      });
+
+      if (countEl) {
+        const label = filter === 'all' ? `${visible} ferramentas · 4 áreas` : `${visible} ferramentas nesta área`;
+        countEl.textContent = label;
+      }
     }
-  };
 
-  // Escuta o evento de rolagem
-  window.addEventListener('load', toggleBackToTop);
-  document.addEventListener('scroll', toggleBackToTop);
-}
+    if (type === 'portfolio') {
+      const filter = btn.dataset.filter;
+      const cards = document.querySelectorAll('#portfolioGrid .project-card');
+      const countEl = document.getElementById('portfolioCount');
+      let visible = 0;
+
+      cards.forEach((card) => {
+        const match = filter === 'all' || card.dataset.cat === filter;
+        card.hidden = !match;
+        if (match) {
+          visible += 1;
+          const media = card.querySelector('.reveal-media');
+          if (media) media.classList.add('is-visible');
+        }
+      });
+
+      if (countEl) {
+        const padded = String(visible).padStart(2, '0');
+        countEl.textContent = visible === 1 ? `${padded} projeto` : `${padded} projetos`;
+      }
+    }
+
+    if (type === 'resume') {
+      const targetId = btn.dataset.tab;
+      document.querySelectorAll('.resume-panel').forEach((panel) => {
+        panel.hidden = panel.id !== targetId;
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Acordeões Editoriais (Certificações e Serviços)
+     ------------------------------------------------------------------------ */
+  function initAccordions() {
+    document.querySelectorAll('[data-accordion]').forEach((accordion) => {
+      const items = Array.from(accordion.querySelectorAll('.accordion-item'));
+
+      items.forEach((item) => {
+        const trigger = item.querySelector('.accordion-trigger');
+        if (!trigger) return;
+
+        trigger.addEventListener('click', () => {
+          const willOpen = !item.classList.contains('is-open');
+
+          items.forEach((other) => {
+            const otherTrigger = other.querySelector('.accordion-trigger');
+            other.classList.remove('is-open');
+            otherTrigger?.setAttribute('aria-expanded', 'false');
+          });
+
+          if (willOpen) {
+            item.classList.add('is-open');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     6. Reveal único por clip-path nas imagens do portfólio
+     ------------------------------------------------------------------------ */
+  function initPortfolioImageReveal() {
+    const mediaEls = document.querySelectorAll('.reveal-media');
+    if (!mediaEls.length) return;
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      mediaEls.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        });
+      },
+      { rootMargin: '0px 0px 80px 0px', threshold: 0.01 }
+    );
+
+    mediaEls.forEach((el) => observer.observe(el));
+  }
+
+  /* ------------------------------------------------------------------------
+     7. Botão de Copiar E-mail com Crossfade blur(2px)
+     ------------------------------------------------------------------------ */
+  function initCopyEmail() {
+    const btn = document.getElementById('copyEmailBtn');
+    const label = document.getElementById('copyEmailLabel');
+    if (!btn || !label) return;
+
+    let resetTimer = null;
+
+    const swapLabel = (text) => {
+      label.classList.add('is-swapping');
+      setTimeout(() => {
+        label.textContent = text;
+        label.classList.remove('is-swapping');
+      }, 120);
+    };
+
+    btn.addEventListener('click', async () => {
+      const email = btn.dataset.email;
+      if (!email) return;
+
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const temp = document.createElement('textarea');
+        temp.value = email;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      }
+
+      swapLabel('E-mail copiado ✓');
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => {
+        swapLabel('Copiar e-mail');
+      }, 2200);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     8. Horário Local ao Vivo (Santa Helena de Goiás — BRT)
+     ------------------------------------------------------------------------ */
+  function initLocalClock() {
+    const clockEl = document.getElementById('localClock');
+    if (!clockEl) return;
+
+    const formatter = new Intl.DateTimeFormat('pt-BR', {
+      timeZone: 'America/Sao_Paulo',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false,
+    });
+
+    const update = () => {
+      clockEl.textContent = `SHGO · ${formatter.format(new Date())} BRT`;
+    };
+
+    update();
+    setInterval(update, 30000);
+  }
+
+  /* Inicialização */
+  document.addEventListener('DOMContentLoaded', () => {
+    initHeroEntrance();
+    initNavigationState();
+    initMobileDrawer();
+    initSegmentedControls();
+    initAccordions();
+    initPortfolioImageReveal();
+    initCopyEmail();
+    initLocalClock();
+  });
+})();
